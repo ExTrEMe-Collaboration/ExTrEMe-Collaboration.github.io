@@ -30,6 +30,52 @@
   location: São Paulo, Brazil
   event_url: https://indico.global/event/15832/overview
   url: https://indico.global/event/15832/contributions/166452/
+
+- date: "2026-12"
+  speaker: Thiago S. Domingues
+  coauthors: [N. A. Moraes, M. Luzum]
+  type: Talk
+  title: "The Effect of Correlated Experimental Uncertainties on Bayesian Inference of Quark-Gluon Plasma Properties"
+  event: 15th Latin American Symposium on Nuclear Physics and Applications (LASNPA)
+  location: São Paulo, Brazil
+  event_url: https://indico.global/event/15832/overview
+  url: https://indico.global/event/15832/contributions/168385/
+
+- date: "2026-12"
+  speaker: Fernando Gardim
+  type: Talk
+  title: "Unlocking \"imprints\" of conserved charges in the initial state of heavy-ion collisions"
+  event: 15th Latin American Symposium on Nuclear Physics and Applications (LASNPA)
+  location: São Paulo, Brazil
+  event_url: https://indico.global/event/15832/overview
+  url: https://indico.global/event/15832/contributions/168480/
+
+- date: "2026-12"
+  speaker: Gabriel S. Denicol
+  type: Talk
+  title: "From Heavy-Ion Collisions to Neutron Stars: Testing the Limits of Relativistic Hydrodynamics"
+  event: 15th Latin American Symposium on Nuclear Physics and Applications (LASNPA)
+  location: São Paulo, Brazil
+  event_url: https://indico.global/event/15832/overview
+  url: https://indico.global/event/15832/contributions/169446/
+
+- date: "2026-12"
+  speaker: Mauricio Hippert
+  type: Talk
+  title: "Modelling the finite-density QCD equation of state"
+  event: 15th Latin American Symposium on Nuclear Physics and Applications (LASNPA)
+  location: São Paulo, Brazil
+  event_url: https://indico.global/event/15832/overview
+  url: https://indico.global/event/15832/contributions/171550/
+
+- date: "2026-12"
+  speaker: Tiago Nunes da Silva
+  type: Talk
+  title: "A Stochastic Transport Approach to Heavy-Ion Collisions and Beyond"
+  event: 15th Latin American Symposium on Nuclear Physics and Applications (LASNPA)
+  location: São Paulo, Brazil
+  event_url: https://indico.global/event/15832/overview
+  url: https://indico.global/event/15832/contributions/166451/
 - date: "2026-11"
   speaker: Osvaldo F. Neto
   type: Seminar
