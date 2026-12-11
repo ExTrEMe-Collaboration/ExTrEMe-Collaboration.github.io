@@ -10,6 +10,7 @@
 #              (e.g. an external collaborator presenting joint work); write "First Last".
 #   type:      One of: Plenary talk | Invited talk | Talk | Flash talk | Seminar | Colloquium | Poster
 #              ("Talk" = contributed or unspecified oral presentation.)
+#   award:     (optional) Award or distinction (e.g. "Best Poster Award").
 #   title:     Always double-quoted, original language and capitalisation.
 #              Omit only if the title was never recorded.
 #   event:     Official event name in its original language, with edition/year and a

@@ -33,7 +33,7 @@ TALK_TYPES = ["Plenary talk", "Invited talk", "Talk", "Flash talk", "Seminar", "
 TYPE_ALIASES = {"oral": "Talk", "contributed": "Talk", "contributed talk": "Talk", "invited": "Invited talk",
                 "plenary": "Plenary talk", "invited plenary": "Plenary talk", "flash": "Flash talk",
                 "poster": "Poster", "seminar": "Seminar", "colloquium": "Colloquium"}
-TALK_KEYS = ["date", "speaker", "external", "type", "title", "event", "location",
+TALK_KEYS = ["date", "speaker", "external", "type", "award", "title", "event", "location",
              "url", "event_url", "video", "coauthors"]
 TALK_REQUIRED = ["date", "speaker", "type", "event"]
 MEMBER_KEYS = ["name", "position", "affiliation", "country", "lattes", "orcid", "inspire", "url", "role"]
@@ -240,7 +240,7 @@ for t in talks:
         error(F, ln, f"{where}: speaker {speaker!r} is not in _data/members.yml.{suggest(speaker, sorted(member_set))} "
                      "Use the exact name from members.yml, add the person there, or add 'external: true' for a non-member.")
 
-    for key in ("title", "event", "location"):
+    for key in ("title", "event", "location", "award"):
         if key in t and not isinstance(t[key], str):
             error(F, ln, f"{where}: {key} must be text; wrap it in double quotes")
     for key in ("url", "event_url", "video"):
