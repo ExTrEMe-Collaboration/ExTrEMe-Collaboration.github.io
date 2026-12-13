@@ -3,18 +3,70 @@
     collisions, developed with the support of the FAPESP thematic project 2017/05685-2
     and its successors.
   items:
-  - year: 2019
-    title: Testing a Best-Fit Hydrodynamical Model Using PCA
+  - year: 2026
+    title: Are hybrid hydrodynamic models missing soft-pion physics?
+    authors: O. Ferreira et al. (The ExTrEMe Collaboration)
+    venue: Preprint
+    arxiv: '2611.18290'
+  - year: 2026
+    title: Scaled transverse-momentum spectra as a probe of collective dynamics in
+      heavy-ion collisions
+    authors: T. S. Domingues and M. Luzum, for the ExTrEMe Collaboration
+    venue: Preprint
+    note: Advances in QCD at the LHC and the EIC 2025 proceedings
+    arxiv: '2603.15891'
+  - year: 2026
+    title: The shape of transverse momentum spectra in hybrid hydrodynamic models
+    authors: T. S. Domingues et al. (The ExTrEMe Collaboration)
+    venue: Under review
+    arxiv: '2602.22490'
+  - year: 2026
+    title: Probing the onset of collectivity via scaled particle spectra in ultrarelativistic
+      nuclear collisions
+    authors: T. S. Domingues et al. (The ExTrEMe Collaboration)
+    venue: EPJ Web Conf. 364, 04011 (2026)
+    note: Quark Matter 2025 proceedings
+    doi: 10.1051/epjconf/202636404011
+    arxiv: '2508.21176'
+  - year: 2025
+    title: Universality of scaled particle spectra in ultrarelativistic heavy-ion
+      collisions
+    authors: C. D. Muncinelli et al. (The ExTrEMe Collaboration)
+    venue: Phys. Rev. C 112, 064922 (2025)
+    doi: 10.1103/PhysRevC.112.064922
+    arxiv: '2406.15208'
+  - year: 2024
+    title: Effect of causality constraints on Bayesian analyses of heavy-ion collisions
+    authors: T. S. Domingues et al. (The ExTrEMe Collaboration)
+    venue: Phys. Rev. C 110, 064904 (2024)
+    doi: 10.1103/PhysRevC.110.064904
+    arxiv: '2409.17127'
+  - year: 2024
+    title: Causality violations in simulations of large and small heavy-ion collisions
+    authors: R. Krupczak et al. (The ExTrEMe Collaboration)
+    venue: Phys. Rev. C 109, 034908 (2024)
+    doi: 10.1103/PhysRevC.109.034908
+    arxiv: '2311.02210'
+  - year: 2023
+    title: Pre-hydrodynamic evolution in large and small systems
+    authors: T. N. da Silva et al. (The ExTrEMe Collaboration)
+    venue: Phys. Rev. C 107, 044901 (2023)
+    doi: 10.1103/PhysRevC.107.044901
+    arxiv: '2211.10561'
+  - year: 2023
+    title: Assessing the ultracentral flow puzzle in hydrodynamic modeling of heavy-ion
+      collisions
+    authors: A. V. Giannini et al. (The ExTrEMe Collaboration)
+    venue: Phys. Rev. C 107, 044907 (2023)
+    doi: 10.1103/PhysRevC.107.044907
+    arxiv: '2203.17011'
+  - year: 2021
+    title: Pre-hydrodynamic evolution and its signatures in final-state heavy-ion
+      observables
     authors: T. N. da Silva et al.
-    venue: Proceedings 10, 5 (2019)
-    doi: 10.3390/proceedings2019010005
-    arxiv: '1811.05048'
-  - year: 2020
-    title: Measuring Momentum-Dependent Flow Fluctuations in Heavy-Ion Collisions
-    authors: M. Hippert et al.
-    venue: Phys. Rev. C 101, 034903 (2020)
-    doi: 10.1103/PhysRevC.101.034903
-    arxiv: '1906.08915'
+    venue: Phys. Rev. C 103, 054906 (2021)
+    doi: 10.1103/PhysRevC.103.054906
+    arxiv: '2006.02324'
   - year: 2021
     title: Momentum-dependent flow fluctuations as a hydrodynamic response to initial
       geometry
@@ -30,73 +82,41 @@
     venue: Phys. Rev. C 102, 064909 (2020)
     doi: 10.1103/PhysRevC.102.064909
     arxiv: '2006.13358'
-  - year: 2021
-    title: Pre-hydrodynamic evolution and its signatures in final-state heavy-ion
-      observables
+  - year: 2020
+    title: Measuring Momentum-Dependent Flow Fluctuations in Heavy-Ion Collisions
+    authors: M. Hippert et al.
+    venue: Phys. Rev. C 101, 034903 (2020)
+    doi: 10.1103/PhysRevC.101.034903
+    arxiv: '1906.08915'
+  - year: 2019
+    title: Testing a Best-Fit Hydrodynamical Model Using PCA
     authors: T. N. da Silva et al.
-    venue: Phys. Rev. C 103, 054906 (2021)
-    doi: 10.1103/PhysRevC.103.054906
-    arxiv: '2006.02324'
-  - year: 2023
-    title: Pre-hydrodynamic evolution in large and small systems
-    authors: T. N. da Silva et al. (The ExTrEMe Collaboration)
-    venue: Phys. Rev. C 107, 044901 (2023)
-    doi: 10.1103/PhysRevC.107.044901
-    arxiv: '2211.10561'
-  - year: 2023
-    title: Assessing the ultracentral flow puzzle in hydrodynamic modeling of heavy-ion
-      collisions
-    authors: A. V. Giannini et al. (The ExTrEMe Collaboration)
-    venue: Phys. Rev. C 107, 044907 (2023)
-    doi: 10.1103/PhysRevC.107.044907
-    arxiv: '2203.17011'
-  - year: 2024
-    title: Causality violations in simulations of large and small heavy-ion collisions
-    authors: R. Krupczak et al. (The ExTrEMe Collaboration)
-    venue: Phys. Rev. C 109, 034908 (2024)
-    doi: 10.1103/PhysRevC.109.034908
-    arxiv: '2311.02210'
-  - year: 2025
-    title: Universality of scaled particle spectra in ultrarelativistic heavy-ion
-      collisions
-    authors: C. D. Muncinelli et al. (The ExTrEMe Collaboration)
-    venue: Phys. Rev. C 112, 064922 (2025)
-    doi: 10.1103/PhysRevC.112.064922
-    arxiv: '2406.15208'
-  - year: 2026
-    title: Probing the onset of collectivity via scaled particle spectra in ultrarelativistic
-      nuclear collisions
-    authors: T. S. Domingues et al. (The ExTrEMe Collaboration)
-    venue: EPJ Web Conf. 364, 04011 (2026)
-    note: Quark Matter 2025 proceedings
-    doi: 10.1051/epjconf/202636404011
-    arxiv: '2508.21176'
-  - year: 2026
-    title: The shape of transverse momentum spectra in hybrid hydrodynamic models
-    authors: T. S. Domingues et al. (The ExTrEMe Collaboration)
-    venue: Under review
-    arxiv: '2602.22490'
-  - year: 2026
-    title: Scaled transverse-momentum spectra as a probe of collective dynamics in
-      heavy-ion collisions
-    authors: T. S. Domingues and M. Luzum, for the ExTrEMe Collaboration
-    venue: Preprint
-    note: Advances in QCD at the LHC and the EIC 2025 proceedings
-    arxiv: '2603.15891'
-  - year: 2024
-    title: Effect of causality constraints on Bayesian analyses of heavy-ion collisions
-    authors: T. S. Domingues et al. (The ExTrEMe Collaboration)
-    venue: Phys. Rev. C 110, 064904 (2024)
-    doi: 10.1103/PhysRevC.110.064904
-    arxiv: '2409.17127'
-  - year: 2026
-    title: Are hybrid hydrodynamic models missing soft-pion physics?
-    authors: O. Ferreira et al. (The ExTrEMe Collaboration)
-    venue: Preprint
-    arxiv: '2611.18290'
+    venue: Proceedings 10, 5 (2019)
+    doi: 10.3390/proceedings2019010005
+    arxiv: '1811.05048'
 - category: Selected Related Theory Papers
   description: A selection of related theory papers by collaboration members.
   items:
+  - year: 2026
+    title: Flux-conservative Bemfica-Disconzi-Noronha-Kovtun hydrodynamics and shock
+      regularization
+    authors: N. Clarisse, E. O. Pinho, T. Patel, F. S. Bemfica, M. Hippert, and J.
+      Noronha
+    venue: Phys. Rev. D 113, 024051 (2026)
+    doi: 10.1103/PhysRevD.113.024051
+    arxiv: '2510.16603'
+  - year: 2020
+    title: Exact hydrodynamic attractor of an ultrarelativistic gas of hard spheres
+    authors: G. S. Denicol and J. Noronha
+    venue: Phys. Rev. Lett. 124, 152301 (2020)
+    doi: 10.1103/PhysRevLett.124.152301
+    arxiv: '1908.09957'
+  - year: 2019
+    title: Causality of the Einstein-Israel-Stewart theory with bulk viscosity
+    authors: F. S. Bemfica, M. M. Disconzi, and J. Noronha
+    venue: Phys. Rev. Lett. 122, 221602 (2019)
+    doi: 10.1103/PhysRevLett.122.221602
+    arxiv: '1901.06701'
   - year: 2018
     title: Analytical attractor and the divergence of the slow-roll expansion in relativistic
       hydrodynamics
@@ -110,26 +130,6 @@
     venue: Phys. Rev. D 97, 036020 (2018)
     doi: 10.1103/PhysRevD.97.036020
     arxiv: '1709.06644'
-  - year: 2019
-    title: Causality of the Einstein-Israel-Stewart theory with bulk viscosity
-    authors: F. S. Bemfica, M. M. Disconzi, and J. Noronha
-    venue: Phys. Rev. Lett. 122, 221602 (2019)
-    doi: 10.1103/PhysRevLett.122.221602
-    arxiv: '1901.06701'
-  - year: 2020
-    title: Exact hydrodynamic attractor of an ultrarelativistic gas of hard spheres
-    authors: G. S. Denicol and J. Noronha
-    venue: Phys. Rev. Lett. 124, 152301 (2020)
-    doi: 10.1103/PhysRevLett.124.152301
-    arxiv: '1908.09957'
-  - year: 2026
-    title: Flux-conservative Bemfica-Disconzi-Noronha-Kovtun hydrodynamics and shock
-      regularization
-    authors: N. Clarisse, E. O. Pinho, T. Patel, F. S. Bemfica, M. Hippert, and J.
-      Noronha
-    venue: Phys. Rev. D 113, 024051 (2026)
-    doi: 10.1103/PhysRevD.113.024051
-    arxiv: '2510.16603'
 - category: Theses
   description: PhD and MSc theses by students of the collaboration.
   items:
